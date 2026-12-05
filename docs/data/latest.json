@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "stocks": [
     {
       "symbol": "2330",
@@ -23,7 +23,7 @@
         "low52": 2000.0
       },
       "alerts": [],
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-05"
     },
     {
       "symbol": "3037",
@@ -47,7 +47,60 @@
         "low52": 537.0
       },
       "alerts": [],
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-05"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "currency": "USD",
+      "price": 138.81,
+      "change": -11.76,
+      "change_pct": -7.81,
+      "volume": 341870600,
+      "open": 140.05,
+      "high": 141.18,
+      "low": 136.51,
+      "indicators": {
+        "sma7": 149.88,
+        "sma20": 156.86,
+        "ema12": 152.62,
+        "ema26": 166.11,
+        "rsi14": 39.87,
+        "high52": 238.86,
+        "low52": 125.33
+      },
+      "alerts": [
+        {
+          "type": "price_surge",
+          "msg": "💥 急跌 NVDA (NVIDIA) 單日 -7.81%，現價 138.81"
+        }
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "currency": "USD",
+      "price": 410.65,
+      "change": -14.11,
+      "change_pct": -3.32,
+      "volume": 31163200,
+      "open": 420.31,
+      "high": 424.57,
+      "low": 408.35,
+      "indicators": {
+        "sma7": 411.19,
+        "sma20": 390.34,
+        "ema12": 403.27,
+        "ema26": 393.22,
+        "rsi14": 56.55,
+        "high52": 489.88,
+        "low52": 298.32
+      },
+      "alerts": [],
+      "updated_at": "2026-12-05"
     }
   ]
 }
