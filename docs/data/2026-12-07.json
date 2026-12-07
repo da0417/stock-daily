@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-07",
+  "stocks": [
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "market": "TW",
+      "currency": "TWD",
+      "price": 2260.0,
+      "change": -55.0,
+      "change_pct": -2.38,
+      "volume": 0,
+      "open": 2260.0,
+      "high": 2260.0,
+      "low": 2260.0,
+      "indicators": {
+        "sma7": 2252.86,
+        "sma20": 2222.25,
+        "ema12": 2239.82,
+        "ema26": 2260.05,
+        "rsi14": 52.94,
+        "high52": 2585.0,
+        "low52": 2000.0
+      },
+      "alerts": [],
+      "updated_at": "2026-12-07"
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "market": "TW",
+      "currency": "TWD",
+      "price": 788.0,
+      "change": -38.0,
+      "change_pct": -4.6,
+      "volume": 0,
+      "open": 788.0,
+      "high": 788.0,
+      "low": 788.0,
+      "indicators": {
+        "sma7": 736.14,
+        "sma20": 703.7,
+        "ema12": 728.77,
+        "ema26": 779.54,
+        "rsi14": 56.26,
+        "high52": 1325.0,
+        "low52": 537.0
+      },
+      "alerts": [],
+      "updated_at": "2026-12-07"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "currency": "USD",
+      "price": 138.81,
+      "change": -11.76,
+      "change_pct": -7.81,
+      "volume": 341870600,
+      "open": 140.05,
+      "high": 141.18,
+      "low": 136.51,
+      "indicators": {
+        "sma7": 149.88,
+        "sma20": 156.86,
+        "ema12": 152.62,
+        "ema26": 166.11,
+        "rsi14": 39.87,
+        "high52": 238.86,
+        "low52": 125.33
+      },
+      "alerts": [
+        {
+          "type": "price_surge",
+          "msg": "💥 急跌 NVDA (NVIDIA) 單日 -7.81%，現價 138.81"
+        }
+      ],
+      "updated_at": "2026-12-07"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "currency": "USD",
+      "price": 410.65,
+      "change": -14.11,
+      "change_pct": -3.32,
+      "volume": 31163200,
+      "open": 420.31,
+      "high": 424.57,
+      "low": 408.35,
+      "indicators": {
+        "sma7": 411.19,
+        "sma20": 390.34,
+        "ema12": 403.27,
+        "ema26": 393.22,
+        "rsi14": 56.55,
+        "high52": 489.88,
+        "low52": 298.32
+      },
+      "alerts": [],
+      "updated_at": "2026-12-07"
+    }
+  ]
+}
