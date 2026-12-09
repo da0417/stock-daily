@@ -1,111 +1,53 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "stocks": [
     {
       "symbol": "2330",
       "name": "台積電",
       "market": "TW",
       "currency": "TWD",
-      "price": 2130.0,
+      "price": 2120.0,
       "change": -10.0,
       "change_pct": -0.47,
-      "volume": 36494,
-      "open": 2125.0,
-      "high": 2150.0,
-      "low": 2105.0,
+      "volume": 24575,
+      "open": 2110.0,
+      "high": 2135.0,
+      "low": 2100.0,
       "indicators": {
-        "sma7": 2245.0,
-        "sma20": 2209.75,
-        "ema12": 2209.93,
-        "ema26": 2242.19,
-        "rsi14": 47.34,
+        "sma7": 2222.14,
+        "sma20": 2196.0,
+        "ema12": 2196.09,
+        "ema26": 2233.14,
+        "rsi14": 51.28,
         "high52": 2585.0,
         "low52": 2000.0
       },
       "alerts": [],
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-09"
     },
     {
       "symbol": "3037",
       "name": "欣興",
       "market": "TW",
       "currency": "TWD",
-      "price": 677.0,
-      "change": -33.0,
-      "change_pct": -4.65,
-      "volume": 31337,
-      "open": 661.0,
-      "high": 695.0,
-      "low": 648.0,
+      "price": 670.0,
+      "change": -7.0,
+      "change_pct": -1.03,
+      "volume": 34191,
+      "open": 678.0,
+      "high": 708.0,
+      "low": 652.0,
       "indicators": {
-        "sma7": 750.14,
-        "sma20": 693.8,
-        "ema12": 718.36,
-        "ema26": 767.18,
-        "rsi14": 51.13,
+        "sma7": 744.43,
+        "sma20": 684.1,
+        "ema12": 710.92,
+        "ema26": 759.98,
+        "rsi14": 56.13,
         "high52": 1325.0,
         "low52": 537.0
       },
       "alerts": [],
-      "updated_at": "2026-12-08"
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "market": "US",
-      "currency": "USD",
-      "price": 130.87,
-      "change": -7.94,
-      "change_pct": -5.72,
-      "volume": 328936700,
-      "open": 129.68,
-      "high": 132.46,
-      "low": 126.54,
-      "indicators": {
-        "sma7": 147.28,
-        "sma20": 154.09,
-        "ema12": 149.27,
-        "ema26": 163.5,
-        "rsi14": 39.46,
-        "high52": 238.86,
-        "low52": 125.33
-      },
-      "alerts": [
-        {
-          "type": "price_surge",
-          "msg": "💥 急跌 NVDA (NVIDIA) 單日 -5.72%，現價 130.87"
-        }
-      ],
-      "updated_at": "2026-12-08"
-    },
-    {
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "market": "US",
-      "currency": "USD",
-      "price": 368.12,
-      "change": -42.53,
-      "change_pct": -10.36,
-      "volume": 73427200,
-      "open": 370.81,
-      "high": 371.6,
-      "low": 357.7,
-      "indicators": {
-        "sma7": 409.47,
-        "sma20": 390.84,
-        "ema12": 397.86,
-        "ema26": 391.36,
-        "rsi14": 46.91,
-        "high52": 489.88,
-        "low52": 298.32
-      },
-      "alerts": [
-        {
-          "type": "price_surge",
-          "msg": "💥 急跌 TSLA (Tesla) 單日 -10.36%，現價 368.12"
-        }
-      ],
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-09"
     }
   ]
 }
