@@ -1,53 +1,53 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "stocks": [
     {
       "symbol": "2330",
       "name": "台積電",
       "market": "TW",
       "currency": "TWD",
-      "price": 2120.0,
-      "change": -10.0,
-      "change_pct": -0.47,
-      "volume": 24575,
-      "open": 2110.0,
-      "high": 2135.0,
-      "low": 2100.0,
+      "price": 2110.0,
+      "change": -5.0,
+      "change_pct": -0.24,
+      "volume": 23789,
+      "open": 2160.0,
+      "high": 2160.0,
+      "low": 2110.0,
       "indicators": {
-        "sma7": 2222.14,
-        "sma20": 2196.0,
-        "ema12": 2196.09,
-        "ema26": 2233.14,
-        "rsi14": 51.28,
+        "sma7": 2197.86,
+        "sma20": 2184.5,
+        "ema12": 2182.85,
+        "ema26": 2224.01,
+        "rsi14": 57.97,
         "high52": 2585.0,
         "low52": 2000.0
       },
       "alerts": [],
-      "updated_at": "2026-12-09"
+      "updated_at": "2026-12-10"
     },
     {
       "symbol": "3037",
       "name": "欣興",
       "market": "TW",
       "currency": "TWD",
-      "price": 670.0,
-      "change": -7.0,
-      "change_pct": -1.03,
-      "volume": 34191,
-      "open": 678.0,
-      "high": 708.0,
-      "low": 652.0,
+      "price": 671.0,
+      "change": 1.0,
+      "change_pct": 0.15,
+      "volume": 27141,
+      "open": 711.0,
+      "high": 712.0,
+      "low": 663.0,
       "indicators": {
-        "sma7": 744.43,
-        "sma20": 684.1,
-        "ema12": 710.92,
-        "ema26": 759.98,
-        "rsi14": 56.13,
+        "sma7": 728.71,
+        "sma20": 678.05,
+        "ema12": 704.78,
+        "ema26": 753.39,
+        "rsi14": 62.27,
         "high52": 1325.0,
         "low52": 537.0
       },
       "alerts": [],
-      "updated_at": "2026-12-09"
+      "updated_at": "2026-12-10"
     }
   ]
 }
