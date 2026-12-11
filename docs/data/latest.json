@@ -1,53 +1,58 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "stocks": [
     {
       "symbol": "2330",
       "name": "台積電",
       "market": "TW",
       "currency": "TWD",
-      "price": 2110.0,
-      "change": -5.0,
-      "change_pct": -0.24,
-      "volume": 23789,
-      "open": 2160.0,
-      "high": 2160.0,
-      "low": 2110.0,
+      "price": 2010.0,
+      "change": -100.0,
+      "change_pct": -4.74,
+      "volume": 32658,
+      "open": 2010.0,
+      "high": 2035.0,
+      "low": 2000.0,
       "indicators": {
-        "sma7": 2197.86,
-        "sma20": 2184.5,
-        "ema12": 2182.85,
-        "ema26": 2224.01,
-        "rsi14": 57.97,
+        "sma7": 2155.0,
+        "sma20": 2167.5,
+        "ema12": 2156.26,
+        "ema26": 2208.16,
+        "rsi14": 48.68,
         "high52": 2585.0,
         "low52": 2000.0
       },
       "alerts": [],
-      "updated_at": "2026-12-10"
+      "updated_at": "2026-12-11"
     },
     {
       "symbol": "3037",
       "name": "欣興",
       "market": "TW",
       "currency": "TWD",
-      "price": 671.0,
-      "change": 1.0,
-      "change_pct": 0.15,
-      "volume": 27141,
-      "open": 711.0,
-      "high": 712.0,
-      "low": 663.0,
+      "price": 604.0,
+      "change": -67.0,
+      "change_pct": -9.99,
+      "volume": 10690,
+      "open": 607.0,
+      "high": 624.0,
+      "low": 604.0,
       "indicators": {
-        "sma7": 728.71,
-        "sma20": 678.05,
-        "ema12": 704.78,
-        "ema26": 753.39,
-        "rsi14": 62.27,
+        "sma7": 706.57,
+        "sma20": 669.0,
+        "ema12": 689.28,
+        "ema26": 742.32,
+        "rsi14": 53.89,
         "high52": 1325.0,
         "low52": 537.0
       },
-      "alerts": [],
-      "updated_at": "2026-12-10"
+      "alerts": [
+        {
+          "type": "price_surge",
+          "msg": "💥 急跌 3037 (欣興) 單日 -9.99%，現價 604.0"
+        }
+      ],
+      "updated_at": "2026-12-11"
     }
   ]
 }
