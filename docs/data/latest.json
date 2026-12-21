@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "stocks": [
     {
       "symbol": "2330",
@@ -9,10 +9,10 @@
       "price": 2125.0,
       "change": 35.0,
       "change_pct": 1.67,
-      "volume": 48878,
-      "open": 2155.0,
-      "high": 2165.0,
-      "low": 2105.0,
+      "volume": 0,
+      "open": 2125.0,
+      "high": 2125.0,
+      "low": 2125.0,
       "indicators": {
         "sma7": 2057.86,
         "sma20": 2148.75,
@@ -23,7 +23,7 @@
         "low52": 2000.0
       },
       "alerts": [],
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
     },
     {
       "symbol": "3037",
@@ -33,10 +33,10 @@
       "price": 633.0,
       "change": -23.0,
       "change_pct": -3.51,
-      "volume": 47273,
-      "open": 694.0,
-      "high": 700.0,
-      "low": 613.0,
+      "volume": 0,
+      "open": 633.0,
+      "high": 633.0,
+      "low": 633.0,
       "indicators": {
         "sma7": 618.57,
         "sma20": 664.8,
@@ -47,7 +47,55 @@
         "low52": 537.0
       },
       "alerts": [],
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "currency": "USD",
+      "price": 141.22,
+      "change": 3.45,
+      "change_pct": 2.5,
+      "volume": 377201600,
+      "open": 137.69,
+      "high": 141.72,
+      "low": 134.57,
+      "indicators": {
+        "sma7": 128.32,
+        "sma20": 139.31,
+        "ema12": 134.49,
+        "ema26": 146.5,
+        "rsi14": 42.42,
+        "high52": 238.86,
+        "low52": 119.22
+      },
+      "alerts": [],
+      "updated_at": "2026-12-21"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "currency": "USD",
+      "price": 393.33,
+      "change": 17.3,
+      "change_pct": 4.6,
+      "volume": 57212900,
+      "open": 375.5,
+      "high": 393.82,
+      "low": 374.59,
+      "indicators": {
+        "sma7": 365.53,
+        "sma20": 381.74,
+        "ema12": 375.06,
+        "ema26": 378.59,
+        "rsi14": 42.64,
+        "high52": 488.73,
+        "low52": 298.32
+      },
+      "alerts": [],
+      "updated_at": "2026-12-21"
     }
   ]
 }
