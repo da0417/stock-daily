@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-24",
+  "stocks": [
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "market": "TW",
+      "currency": "TWD",
+      "price": 2065.0,
+      "change": -80.0,
+      "change_pct": -3.73,
+      "volume": 0,
+      "open": 2065.0,
+      "high": 2065.0,
+      "low": 2065.0,
+      "indicators": {
+        "sma7": 2091.43,
+        "sma20": 2148.5,
+        "ema12": 2113.89,
+        "ema26": 2155.03,
+        "rsi14": 32.64,
+        "high52": 2585.0,
+        "low52": 2000.0
+      },
+      "alerts": [],
+      "updated_at": "2026-12-24"
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "market": "TW",
+      "currency": "TWD",
+      "price": 532.0,
+      "change": -54.0,
+      "change_pct": -9.22,
+      "volume": 0,
+      "open": 532.0,
+      "high": 532.0,
+      "low": 532.0,
+      "indicators": {
+        "sma7": 602.71,
+        "sma20": 665.45,
+        "ema12": 622.29,
+        "ema26": 677.51,
+        "rsi14": 21.62,
+        "high52": 1325.0,
+        "low52": 532.0
+      },
+      "alerts": [
+        {
+          "type": "price_surge",
+          "msg": "💥 急跌 3037 (欣興) 單日 -9.22%，現價 532.0"
+        },
+        {
+          "type": "rsi_oversold",
+          "msg": "📉 超賣訊號 3037 (欣興) RSI=21.6，留意反彈機會"
+        },
+        {
+          "type": "low52",
+          "msg": "⚠️ 52週新低 3037 (欣興) 現價 532.0 跌破年低 532.0"
+        }
+      ],
+      "updated_at": "2026-12-24"
+    }
+  ]
+}
