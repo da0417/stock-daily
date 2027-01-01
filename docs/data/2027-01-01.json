@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-01",
+  "stocks": [
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "market": "TW",
+      "currency": "TWD",
+      "price": 2150.0,
+      "change": -25.0,
+      "change_pct": -1.15,
+      "volume": 17038,
+      "open": 2140.0,
+      "high": 2165.0,
+      "low": 2135.0,
+      "indicators": {
+        "sma7": 2130.71,
+        "sma20": 2124.0,
+        "ema12": 2131.25,
+        "ema26": 2146.34,
+        "rsi14": 53.08,
+        "high52": 2395.0,
+        "low52": 2000.0
+      },
+      "alerts": [],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "market": "TW",
+      "currency": "TWD",
+      "price": 627.0,
+      "change": -4.0,
+      "change_pct": -0.63,
+      "volume": 30790,
+      "open": 604.0,
+      "high": 646.0,
+      "low": 600.0,
+      "indicators": {
+        "sma7": 585.43,
+        "sma20": 637.5,
+        "ema12": 611.21,
+        "ema26": 647.11,
+        "rsi14": 45.42,
+        "high52": 997.0,
+        "low52": 532.0
+      },
+      "alerts": [],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "currency": "USD",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "volume": 139787428,
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "indicators": {
+        "sma7": null,
+        "sma20": null,
+        "ema12": 137.97,
+        "ema26": 143.63,
+        "rsi14": 53.3,
+        "high52": 238.86,
+        "low52": 119.22
+      },
+      "alerts": [],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "currency": "USD",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "volume": 24078697,
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "indicators": {
+        "sma7": null,
+        "sma20": null,
+        "ema12": 384.65,
+        "ema26": 383.11,
+        "rsi14": 77.83,
+        "high52": 451.67,
+        "low52": 298.32
+      },
+      "alerts": [
+        {
+          "type": "rsi_overbought",
+          "msg": "📈 超買訊號 TSLA (Tesla) RSI=77.8，留意回檔風險"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    }
+  ]
+}
