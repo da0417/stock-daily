@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stocks": [
     {
       "symbol": "2330",
@@ -23,7 +23,7 @@
         "low52": 2000.0
       },
       "alerts": [],
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     },
     {
       "symbol": "3037",
@@ -47,60 +47,7 @@
         "low52": 532.0
       },
       "alerts": [],
-      "updated_at": "2027-01-01"
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "market": "US",
-      "currency": "USD",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "volume": 139787428,
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "indicators": {
-        "sma7": null,
-        "sma20": null,
-        "ema12": 137.97,
-        "ema26": 143.63,
-        "rsi14": 53.3,
-        "high52": 238.86,
-        "low52": 119.22
-      },
-      "alerts": [],
-      "updated_at": "2027-01-01"
-    },
-    {
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "market": "US",
-      "currency": "USD",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "volume": 24078697,
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "indicators": {
-        "sma7": null,
-        "sma20": null,
-        "ema12": 384.65,
-        "ema26": 383.11,
-        "rsi14": 77.83,
-        "high52": 451.67,
-        "low52": 298.32
-      },
-      "alerts": [
-        {
-          "type": "rsi_overbought",
-          "msg": "📈 超買訊號 TSLA (Tesla) RSI=77.8，留意回檔風險"
-        }
-      ],
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     }
   ]
 }
